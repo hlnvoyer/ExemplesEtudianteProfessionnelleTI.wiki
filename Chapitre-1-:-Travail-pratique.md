@@ -1,0 +1,30 @@
+# Calcul de notes pondérées d'un groupe de 30 étudiants, de la notation littérale (A+ à E) et la moyenne des notes pondérées
+
+La classe TravailPratique.java contient une fonction main() qui initialise un tableau à deux dimensions, puis utilise une boucle for pour calculer la note pondérée de chaque travail pratique, les 3 premières notes dans le tableau pour chaque étudiant. Même chose pour l'examen de mi-session et de fin de session, les 2 dernières notes dans le tableau pour chaque étudiant. Basé sur cette note pondérée, la notation littérale est déterminée. Prenez note que c'est le barème de notation littérale valide au Québec. 
+
+Plusieurs choses pourraient être améliorées mais pour l'instant on le laisse comme ça dans l'état où cette version serait remise pour un travail pratique.
+
+## Au lieu d'un String pour la notation littérale, utiliser un enum.
+
+La première étape, c'est créer l'enum. 
+public enum NotationLitterale {
+      A_PLUS,
+      A,
+      A_MINUS,
+      B_PLUS,
+      B,
+      B_MINUS,
+      C_PLUS,
+      C,
+      C_MINUS,
+      D_PLUS,
+      D,
+      E
+   }
+
+Puis ajouter une déclaration pour la variable qui contiendra le bon élément dans l'Enum pour chaque note pondérée.
+Finalement, on ajoute un if pour s'assurer que l'ancienne façon de calculer la notation littérale avec l'enum donne le même résultat qu'avant.
+
+## Au lieu d'un tableau à deux dimensions, une autre structure de données comme une liste d'objets Etudiant
+
+Pour cette amélioration, il faut d'abord créer Etudiant.java 
