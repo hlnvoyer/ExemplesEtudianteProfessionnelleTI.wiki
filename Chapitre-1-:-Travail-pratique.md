@@ -26,10 +26,12 @@ Puis ajouter une déclaration pour la variable qui contiendra le bon élément d
 Finalement, on ajoute un if pour s'assurer que l'ancienne façon de calculer la notation littérale avec l'enum donne le même résultat qu'avant.
 J'ai laissé les deux façons pour votre bénéfice.
 
+Le bénéfice principal d'utiliser enum : 
+
 ## Au lieu d'un tableau à deux dimensions, une autre structure de données comme une liste chaînée d'objets Etudiant
 
 Pour cette amélioration, il faut d'abord créer Etudiant.java. Avec l'expérience on peut déjà appréhender le nombre de lignes nécessaires pour créer 30 objets Etudiant en plus de les initialiser 30 pour la création des objets, 180 pour initialiser chaque valeur. Donc on va en profiter pour introduire le patron de conception Fabrique. Tout ce travail va être utile si un jour pas si lointain on a avoir des étudiants de premier cycle, second cycle, troisième cycle. 
 
-Pour éviter plus d'une copie de FabriqueEtudiant.java en mémoire je l'ai définie comme Singleton. 
+Pour éviter plus d'une copie de FabriqueEtudiant.java en mémoire je l'ai définie comme Singleton. Avec celle-ci, seulement 32 lignes ajoutées (import, getInstance(), et les 30 appels à create pour les 30 étudiants). Ce nombre de lignes excluent les lignes qu'il faut pour mettre les objet Etudiant dans une liste chaînée. Si on crée un autre objet FabriqueStructureDeDonnee on peut alors changer la liste chaînée pour un HashMap, ou LinkedArray, etc.
 
 
