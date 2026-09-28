@@ -24,7 +24,8 @@ public enum NotationLitterale {
 
 Puis ajouter une déclaration pour la variable qui contiendra le bon élément dans l'Enum pour chaque note pondérée.
 Finalement, on ajoute un if pour s'assurer que l'ancienne façon de calculer la notation littérale avec l'enum donne le même résultat qu'avant.
+J'ai laissé les deux façons pour votre bénéfice.
 
 ## Au lieu d'un tableau à deux dimensions, une autre structure de données comme une liste d'objets Etudiant
 
-Pour cette amélioration, il faut d'abord créer Etudiant.java 
+Pour cette amélioration, il faut d'abord créer Etudiant.java.
