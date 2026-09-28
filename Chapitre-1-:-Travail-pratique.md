@@ -30,5 +30,6 @@ J'ai laissé les deux façons pour votre bénéfice.
 
 Pour cette amélioration, il faut d'abord créer Etudiant.java. Avec l'expérience on peut déjà appréhender le nombre de lignes nécessaires pour créer 30 objets Etudiant en plus de les initialiser 30 pour la création des objets, 180 pour initialiser chaque valeur. Donc on va en profiter pour introduire le patron de conception Fabrique. Tout ce travail va être utile si un jour pas si lointain on a avoir des étudiants de premier cycle, second cycle, troisième cycle. 
 
+Pour éviter plus d'une copie de FabriqueEtudiant.java en mémoire je l'ai définie comme Singleton. 
 
 
