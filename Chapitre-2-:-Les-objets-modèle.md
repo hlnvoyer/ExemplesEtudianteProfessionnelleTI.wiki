@@ -5,7 +5,7 @@ Cette classe représente un étudiant à l'université. En ce moment, la classe 
 
 ## Étudiant Premier Cycle
 
-Pour l'instant, la classe ne contient que le constructeur. Éventuellement, d'autres variables et fonctions s'y ajouterons.
+Pour l'instant, la classe ne contient que le constructeur. Éventuellement, d'autres variables et fonctions s'y ajouteront.
 
 ## Étudiant Deuxième Cycle
 
