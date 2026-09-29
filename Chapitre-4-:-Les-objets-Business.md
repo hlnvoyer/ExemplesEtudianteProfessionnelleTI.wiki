@@ -34,7 +34,8 @@ Cet objet est défini pour le barème de notation Québécois. Donc c'est une cl
            notationLiteraleEnum = NotationLitterale.E;
         }
          return notationLiteraleEnum;
-    }`
+    }
+    ```
 
 Ce code aurait bien besoin d'être amélioré en utilisant le patron de conception Stratégie. 
 Puisque le nombre d'unités accordé à l'étudiant n'est pas le même si l'étudiant a réussi le cours ou échoué le cours.
