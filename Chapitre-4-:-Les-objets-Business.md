@@ -45,4 +45,4 @@ Basé sur le patron de conception Stratégie, ces objets accorderont les unités
 
 # NotationEchec définit comme singleton
 
-Cet objet évitera d'accorder les unités du cours à un étudiant qui n'aura pas réussi le cours.
+Cet objet évitera d'accorder les unités du cours à un étudiant qui n'aura pas réussi le cours. J'ai ajouté un = dans la condition autrement une note de 50 ne causerait pas un échec ce qui n'est pas la réalité à l'université!
