@@ -7,8 +7,26 @@ Cette classe représente un étudiant à l'université. En ce moment, la classe 
 
 Pour l'instant, la classe ne contient que le constructeur. Éventuellement, d'autres variables et fonctions s'y ajouterons.
 
+## Étudiant Deuxième Cycle
+
+À créer éventuellement.
+
+## Étudiant Troisième Cycle
+
+À créer éventuellement.
 
 # Cours
 
 Cette classe contient : le code et le titre du cours, les prérequis s'il y a lieu et le nombre d'unités
 
+## Cours Premier cycle
+
+À créer éventuellement.
+
+## Cours Deuxième Cycle
+
+À créer éventuellement.
+
+## Cours Troisième Cycle
+
+À créer éventuellement.
