@@ -26,7 +26,7 @@ Puis ajouter une déclaration pour la variable qui contiendra le bon élément d
 Finalement, on ajoute un if pour s'assurer que l'ancienne façon de calculer la notation littérale avec l'enum donne le même résultat qu'avant.
 J'ai laissé les deux façons pour votre bénéfice.
 
-Le bénéfice principal d'utiliser enum : 
+Le bénéfice principal d'utiliser enum : sécurité du type, peut inclure un descriptif en texte, simple à utiliser dans un switch et le meilleur là-dedans cela documente les processus affaires!
 
 ## Au lieu d'un tableau à deux dimensions, une autre structure de données comme une liste chaînée d'objets Etudiant
 
