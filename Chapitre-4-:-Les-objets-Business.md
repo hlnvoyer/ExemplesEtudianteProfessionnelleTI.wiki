@@ -39,10 +39,10 @@ Cet objet est défini pour le barème de notation Québécois. Donc c'est une cl
 Ce code aurait bien besoin d'être amélioré en utilisant le patron de conception Stratégie. 
 Puisque le nombre d'unités accordé à l'étudiant n'est pas le même si l'étudiant a réussi le cours ou échoué le cours.
 
-# BaremeNotationReussite
+# NotationExcellent, NotationTresBien, NotationSatisfaisant, NotationPassable
 
-Basé sur le patron de conception Stratégie, cet objet accordera les unités du cours à l'étudiant qui aura réussi le cours.
+Basé sur le patron de conception Stratégie, ces objets accorderont les unités du cours à l'étudiant qui aura réussi le cours.
 
-# BaremeNotationEchec
+# NotationEchec
 
 Cet objet évitera d'accorder les unités du cours à un étudiant qui n'aura pas réussi le cours.
