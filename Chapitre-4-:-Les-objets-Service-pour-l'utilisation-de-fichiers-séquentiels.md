@@ -4,7 +4,7 @@
 Interface définie pour l'utilisation de fichier séquentiel
 
 
-# FichierSequentielEtudiant
+# Classe FichierSequentielEtudiant
  
 Implémentation de l'interface FichierSequentiel pour le fichier des étudiants
 
