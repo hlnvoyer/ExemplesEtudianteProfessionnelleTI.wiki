@@ -4,6 +4,8 @@ Implémentation de la connexion à la base de données statique pour toute l'app
 
 # Classe CoursDAO
 
+Une fonction pour insérer dans la table cours et une fonction pour obtenir un cours en utilisant le code du cours et son type.
+
 # Classe EtudiantAdmisDAO
 
 # Classe EtudiantCoursDAO
